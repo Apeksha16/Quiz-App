@@ -4,6 +4,8 @@
 }
 body{
   height: 100vh;
-  background-image: linear-gradient(#dbc7ff, #19006c);
+  background-image: linear-gradient(to right, #43cea2, #185a9d);
+color: white;
+
 font-family: 'poppins';
 }

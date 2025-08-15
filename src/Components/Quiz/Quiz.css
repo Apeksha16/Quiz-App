@@ -38,12 +38,17 @@
     margin: auto;
     width: 250px;
     height: 65px;
-    background: #553f9a;
-    color: #fff;
+      background: linear-gradient(to right, #0f2429, #327765);
+  color: white;
+border: none;
     font-size: 25px;
     font-weight: 500;
     border-radius: 8px;
     cursor: pointer;
+}
+
+.container button:hover {
+  opacity: 0.9;
 }
 
 .container index{
